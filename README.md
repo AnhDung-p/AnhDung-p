@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Xin chào, mình là **Phan Anh Dũng**
+# Xin chào, mình là **Phan Anh Dũng**
 
 ### 💻 Software Engineering Student | Aspiring Web Developer
 
